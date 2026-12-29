@@ -1,0 +1,10 @@
+
+streamlit
+requests
+pymupdf
+python-docx
+python-pptx
+openpyxl
+numpy
+sentence-transformers
+faiss-cpu
