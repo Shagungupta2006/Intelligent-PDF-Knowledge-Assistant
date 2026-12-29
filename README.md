@@ -1,6 +1,3 @@
-# Intelligent-PDF-Knowledge-Assistant
-An AI-powered document assistant that summarizes documents, generates quizzes, and answers questions using local LLMs and semantic search.
-
 # 🧠 Intelligent PDF Knowledge Assistant
 
 An AI-powered document assistant that helps users understand and interact with their documents using Local LLMs, Natural Language Processing, and Semantic Search.
